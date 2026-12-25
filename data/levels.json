@@ -1,0 +1,8 @@
+[
+ {"id":1,"name":"La première trace","sector":"LES ARCHIVES","hint":"Enregistre un passage puis utilise ton écho pour maintenir le relais."},
+ {"id":2,"name":"Deux temps","sector":"LES ARCHIVES","hint":"Ton écho peut garder un interrupteur actif pendant que tu avances."},
+ {"id":3,"name":"Le décalage","sector":"LES ARCHIVES","hint":"Le cristal n'est pas obligatoire, mais il révèle un fragment de mémoire."},
+ {"id":4,"name":"Synchrones","sector":"LES PROFONDEURS","hint":"Coordonne tes mouvements avec la trace précédente."},
+ {"id":5,"name":"La chambre muette","sector":"LES PROFONDEURS","hint":"Observe le rythme des plateformes et prépare ton enregistrement."},
+ {"id":6,"name":"Le seuil","sector":"LES PROFONDEURS","hint":"La sortie attend que les deux relais soient activés."}
+]
